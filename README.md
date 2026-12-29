@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Xeney/Xeney/main/assets/banner.gif" alt="Дамир Варламов — Backend Developer (Go)" width="100%">
+  <img src="https://raw.githubusercontent.com/Xeney/Xeney/main/assets/banner.gif" alt="Дамир Варламов — Developer" width="100%">
 </div>
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=28&duration=4000&pause=600&color=00e5ff&center=true&vCenter=true&width=650&lines=Привет!+Я+Дамир;Backend+Developer+(Go);FinTech+%2B+Highload;6%2B+лет+коммерческого+опыта" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=28&duration=4000&pause=600&color=00e5ff&center=true&vCenter=true&width=650&lines=Привет!+Я+Дамир;Developer;6%2B+лет+опыта+разработки" alt="Typing SVG" />
 </h1>
 
 <div align="center">
