@@ -29,58 +29,7 @@
 🚀 Цель: Middle+/Senior Backend Developer в продуктовой команде
 ```
 
-> Проектирую и развиваю высоконагруженные сервисы на Go. Работал с платёжным шлюзом на 20 000 RPS, миграцией монолита на микросервисы, Transactional Outbox/Saga, PCI DSS и observability. Подтверждаю решения метриками: p99, MTTR, потребление ресурсов.
-
----
-
-## Чем занимаюсь
-
-- Разрабатываю микросервисы на Go и gRPC для платёжного ядра: инициирование платежей, статусы, webhooks.
-- Обеспечиваю надёжность: Transactional Outbox, Saga, идемпотентность, retry/backoff, PCI DSS.
-- Оптимизирую производительность: pprof, аллокации, пулы соединений, запросы к PostgreSQL/Redis; p99 320 → 90 мс.
-- Строю observability: Prometheus, Grafana, OpenTelemetry, Jaeger, SLO/SLA, on-call.
-- Работаю с данными: PostgreSQL 500+ млн строк, партиционирование, реплики, ClickHouse.
-
----
-
-## Технологический стек
-
-### Backend
-<p align="left">
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
-  <img src="https://img.shields.io/badge/gRPC-244c5a?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Protobuf-000000?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/REST-02569B?style=for-the-badge" />
-</p>
-
-### Базы данных
-<p align="left">
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black" />
-  <img src="https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white" />
-</p>
-
-### Асинхронность и интеграции
-<p align="left">
-  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white" />
-  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" />
-</p>
-
-### Инфраструктура и observability
-<p align="left">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" />
-  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white" />
-</p>
-
-### Инженерные практики
-
-`Чистая архитектура` · `SOLID` · `Code Review` · `Unit/Integration tests` · `testcontainers` · `testify` · `pprof` · `golangci-lint` · `AI-assisted development`
+> Проектирую и разрабатываю сайты и приложения.
 
 ---
 
@@ -108,9 +57,7 @@
   [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:damir.itwar@yandex.ru)
   [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Xeney)
 
-  **Открыт к предложениям Middle+/Senior Backend (Go)**
-
-  **FinTech · Highload · удалённо / гибрид**
+  **Открыт к предложениям**
 
 </div>
 
